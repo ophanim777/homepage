@@ -162,3 +162,37 @@ h1, h2, h3 {
 .contact-img img {
   width: 100%;
 }
+
+
+
+@media (min-width: 768px) {
+
+  .about-container {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .about-image {
+    width: 50%;
+  }
+
+  .about-text {
+    width: 50%;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact-container {
+    flex-direction: row;
+  }
+
+  .contact-text {
+    width: 50%;
+  }
+
+  .contact-img {
+    width: 50%;
+  }
+}
