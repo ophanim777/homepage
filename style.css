@@ -145,3 +145,20 @@ h1, h2, h3 {
   filter: none;
   transform: scale(1.2);
 }
+
+
+.contact {
+  background: #17869e;
+  color: white;
+  padding: 40px 20px;
+}
+
+.contact-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-img img {
+  width: 100%;
+}
