@@ -54,3 +54,23 @@ h1, h2, h3 {
 .about-text h2 {
   margin-bottom: 10px;
 }
+
+
+
+.socials {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.socials img {
+  width: 24px;
+  height: 24px;
+  filter: grayscale(100%) brightness(0);
+  transition: 0.2s;
+}
+
+.socials img:hover {
+  filter: none;
+  transform: scale(1.2);
+}
