@@ -109,3 +109,10 @@ h1, h2, h3 {
   color: white;
   font-size: 1.2rem;
 }
+
+.red { background: #a61c1c; }
+.purple { background: #7a73b8; }
+.green { background: #5c8d4e; }
+.pink { background: #b565a7; }
+.orange { background: #d28c3c; }
+.blue { background: #4f8fba; }
