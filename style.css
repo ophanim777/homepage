@@ -37,11 +37,12 @@ h1, h2, h3 {
 
 .about-image {
   position: relative;
+  overflow: hidden;
 }
 
 .about-image img {
   width: 100%;
-  max-height: 400px;
+  height: 300px;
   object-fit: cover;
 }
 
