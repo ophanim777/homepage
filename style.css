@@ -116,3 +116,32 @@ h1, h2, h3 {
 .pink { background: #b565a7; }
 .orange { background: #d28c3c; }
 .blue { background: #4f8fba; }
+
+
+
+.card-body {
+  padding: 15px;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-icons {
+  display: flex;
+  gap: 10px;
+}
+
+.card-icons img {
+  width: 20px;
+  height: 20px;
+  filter: grayscale(100%) brightness(0);
+  transition: 0.2s;
+}
+
+.card-icons img:hover {
+  filter: none;
+  transform: scale(1.2);
+}
