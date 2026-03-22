@@ -16,3 +16,41 @@ body {
 h1, h2, h3 {
   font-family: 'Playfair Display', serif;
 }
+
+
+.about {
+  background: #17869e;
+  padding: 40px 20px;
+}
+
+.about-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.about-image {
+  position: relative;
+}
+
+.about-image img {
+  width: 100%;
+  display: block;
+}
+
+.about-image h1 {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  color: white;
+  font-size: 1.8rem;
+}
+
+.about-text {
+  background: white;
+  padding: 20px;
+}
+
+.about-text h2 {
+  margin-bottom: 10px;
+}
